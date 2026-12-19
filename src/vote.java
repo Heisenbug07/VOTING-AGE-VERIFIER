@@ -11,11 +11,11 @@ public class vote
         if 
         (number>=18 ) 
             {
-            System.out.println("YOU CAN VOTE RUDRA");
+            System.out.println("YOU ARE ELIGIBLE TO VOTE");
         }
         if (number==17)
         {
-            System.out.println(b-number+" YEAR LEFT TO VOTE RUDRA");
+            System.out.println(b-number+" YEAR LEFT TO VOTE.");
         }
         else
         System.out.println(b-number+" YEARS LEFT TO VOTE RUDRA");
